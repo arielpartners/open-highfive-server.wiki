@@ -1,7 +1,9 @@
 Welcome to the open-highfive-server wiki!
 Here is a roadmap of what we are currently working on
+
 ## Azure ##
 Setup Azure environments for integration test and UAT
+
 ## Jenkins ##
 * Setup CI server triggered off of pull request
 * Setup deployment to integration test based on merge to master
@@ -9,9 +11,11 @@ Setup Azure environments for integration test and UAT
 * Setup deployment to UAT based on new release in GitHub
 * Setup artifact repository for releases
 * Automated deployment of releases into production based on manual trigger
+
 ## Administration ##
 * administer users and organizations
 * administer hierarchical org-chart
 * self signup
+
 ## Home Page ##
 * Complete round-trip of submitting high fives and updating the feed
