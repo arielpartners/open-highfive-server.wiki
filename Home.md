@@ -9,9 +9,9 @@ Setup Azure environments for integration test and UAT
 * Setup deployment to UAT based on new release in GitHub
 * Setup artifact repository for releases
 * Automated deployment of releases into production based on manual trigger
-## Administration
+## Administration ##
 * administer users and organizations
 * administer hierarchical org-chart
 * self signup
-## Home Page
+## Home Page ##
 * Complete round-trip of submitting high fives and updating the feed
